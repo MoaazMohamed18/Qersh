@@ -12,9 +12,8 @@ Qersh is a Flutter app for tracking personal income and expenses. It helps users
 - Arabic, right-to-left interface
 
 ## Screenshots
-<img width="308" height="626" alt="Screenshot 2026-12-14 205140" src="https://github.com/user-attachments/assets/ecfc4c72-1c3a-41a6-a599-ce8591deaf51" />
-<img width="303" height="619" alt="Screenshot 2026-12-14 205237" src="https://github.com/user-attachments/assets/ce7e1584-0b50-4b1f-a865-57ec54321535" />
-<img width="304" height="625" alt="Screenshot 2026-12-14 205226" src="https://github.com/user-attachments/assets/2af4e2d2-9805-4d12-bd20-7187a52ad6da" />
-<img width="305" height="620" alt="Screenshot 2026-12-14 205207" src="https://github.com/user-attachments/assets/e822d62e-a26d-4cad-ae24-5791d1850b6a" />
-<img width="305" height="618" alt="Screenshot 2026-12-14 205156" src="https://github.com/user-attachments/assets/e8456732-5412-40f6-b478-950db43b4ed3" />
-
+<img width="308" height="626" alt="Screenshot 2026-12-14 205140" src="https://github.com/user-attachments/assets/b9bbf631-5cca-4002-879f-6cbd3262d776" />
+<img width="305" height="618" alt="Screenshot 2026-12-14 205156" src="https://github.com/user-attachments/assets/bd211b2f-2635-4104-88b1-75ff4c89ee88" />
+<img width="304" height="625" alt="Screenshot 2026-12-14 205226" src="https://github.com/user-attachments/assets/2d7b5d9e-0879-48ff-ba08-caaaa71b9885" />
+<img width="305" height="620" alt="Screenshot 2026-12-14 205207" src="https://github.com/user-attachments/assets/86ff8455-7cbd-4371-91c5-79f8f65d3269" />
+<img width="303" height="619" alt="Screenshot 2026-12-14 205237" src="https://github.com/user-attachments/assets/98a117e4-91b5-417a-b24d-697950820495" />
