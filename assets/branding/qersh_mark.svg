@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs>
+  <linearGradient id="bg" x1="0.1" y1="0" x2="0.9" y2="1">
+    <stop offset="0" stop-color="#21906F"/><stop offset="1" stop-color="#0F4B3C"/>
+  </linearGradient>
+  <radialGradient id="bgGlow" cx="0.3" cy="0.2" r="0.8">
+    <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.2"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="goldRim" x1="0.15" y1="0.05" x2="0.85" y2="0.95">
+    <stop offset="0" stop-color="#FFEDB0"/><stop offset="0.55" stop-color="#F6BC4A"/><stop offset="1" stop-color="#D98E22"/>
+  </linearGradient>
+  <linearGradient id="goldFace" x1="0.2" y1="0.1" x2="0.8" y2="0.9">
+    <stop offset="0" stop-color="#FFE38A"/><stop offset="1" stop-color="#F0A834"/>
+  </linearGradient>
+  <filter id="blur" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="20"/></filter>
+</defs>
+<g transform="translate(256 256) scale(1.0) translate(-256 -256)">
+  <g id="coin">
+    <circle cx="256" cy="256" r="240" fill="url(#goldRim)"/>
+    <circle cx="256" cy="256" r="204" fill="url(#goldFace)"/>
+    <circle cx="256" cy="256" r="204" fill="none" stroke="#C98417" stroke-opacity="0.35" stroke-width="6"/>
+    <path d="M318.5 227.6Q324.7 222.7 324.7 216.1Q324.7 205.9 316.1 200.9Q311.2 198.1 303.8 198.3Q295.6 198.3 290.8 203.3Q286.2 207.8 286.2 216.3Q286.2 223.2 292.3 228.2Q296.1 231.4 304.4 231.4Q313.5 231.4 318.5 227.6ZM210.8 361.9Q248.5 361.9 275.7 344.9Q328.5 310.9 328.5 263.4Q315.7 272.1 296.0 272.1Q258.2 272.1 241.2 257.2Q224.2 242.6 224.2 219.8Q224.2 210.7 225.6 203.1Q229.9 175.4 255.6 165.5Q274.5 158.2 301.0 158.0Q341.9 158.0 359.7 167.9Q373.8 175.7 384.4 204.2Q390.1 219.6 390.1 249.6Q390.1 285.3 379.7 309.2Q361.7 350.6 320.7 378.9Q281.0 406.3 210.0 406.3Q152.3 406.1 129.2 373.0Q115.9 353.9 115.9 323.8Q115.9 292.6 130.1 255.1Q130.1 255.1 192.1 255.1Q177.4 287.2 176.9 314.1Q176.7 322.7 178.8 333.5Q184.0 361.7 210.8 361.9ZM314.0 104.7H340.0V130.7H314.0ZM270.6 104.7H296.6V130.7H270.6Z" fill="#0E4538"/>
+  </g>
+</g>
+</svg>
