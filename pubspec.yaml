@@ -1,5 +1,5 @@
 name: qersh
-description: "A new Flutter project."
+description: "Qersh is a Personal Finance Tracker Flutter app for tracking income and expenses, viewing spending summaries, and managing monthly budgets."
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
